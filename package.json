@@ -1,0 +1,48 @@
+{
+  "name": "claudiacc",
+  "version": "1.0.0",
+  "description": "Voice-enabled Claude Code - talk to Claude in your terminal",
+  "main": "dist/index.js",
+  "bin": {
+    "claudia": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/index.js",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "claude",
+    "ai",
+    "voice",
+    "tts",
+    "stt",
+    "cli",
+    "terminal"
+  ],
+  "author": "zcrypto",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zcrypto8888/claudiacc"
+  },
+  "homepage": "https://github.com/zcrypto8888/claudiacc#readme",
+  "dependencies": {
+    "node-pty": "0.10.1",
+    "open": "^10.1.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.13",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "assets"
+  ]
+}
